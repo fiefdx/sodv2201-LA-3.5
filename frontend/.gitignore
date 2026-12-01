@@ -1,0 +1,7 @@
+# Do NOT put secrets here. VITE_ variables are embedded in the browser build.
+.env
+.env.local
+node_modules
+dist
+*.local
+.DS_Store

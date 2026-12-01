@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit environment files
+.env
+.env.local
+
+# Build output
+dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log
